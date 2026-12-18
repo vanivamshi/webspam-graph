@@ -1,0 +1,309 @@
+{
+  "results": [
+    {
+      "experiment": "lexical only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.785543252528353,
+      "pr_auc": 0.7021586321103767,
+      "recall_at_1pct_fpr": 0.2622618565058776,
+      "recall_ci95": [
+        0.24259221726793675,
+        0.2888629914876368
+      ]
+    },
+    {
+      "experiment": "registration only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.8504214277157013,
+      "pr_auc": 0.803833077124277,
+      "recall_at_1pct_fpr": 0.5399270368869071,
+      "recall_ci95": [
+        0.5196392379408188,
+        0.5618767734089988
+      ]
+    },
+    {
+      "experiment": "graph only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.7697271699185385,
+      "pr_auc": 0.5462718342200238,
+      "recall_at_1pct_fpr": 0.00526955816781516,
+      "recall_ci95": [
+        0.0018139440616132957,
+        0.008107012565869477
+      ]
+    },
+    {
+      "experiment": "cluster only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.42052576004365244,
+      "pr_auc": 0.2805369787107234,
+      "recall_at_1pct_fpr": 0.0024321037697608433,
+      "recall_ci95": [
+        0.0008107012565869477,
+        0.0044588569112282124
+      ]
+    },
+    {
+      "experiment": "main (lexical+registration+graph+cluster)",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.9078479458480894,
+      "pr_auc": 0.8656838877330367,
+      "recall_at_1pct_fpr": 0.565464126469396,
+      "recall_ci95": [
+        0.5474158897446291,
+        0.5869477097689502
+      ]
+    },
+    {
+      "experiment": "main, logistic regression",
+      "model": "lr",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.8770660666150394,
+      "pr_auc": 0.8078374049092911,
+      "recall_at_1pct_fpr": 0.3757600324280503,
+      "recall_ci95": [
+        0.3331982164572355,
+        0.40515808674503445
+      ]
+    },
+    {
+      "experiment": "main without lexical",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.8926881541161497,
+      "pr_auc": 0.8466166486140166,
+      "recall_at_1pct_fpr": 0.5541143088771787,
+      "recall_ci95": [
+        0.5328232671260641,
+        0.575810701256587
+      ]
+    },
+    {
+      "experiment": "main without registration",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.8737733129927188,
+      "pr_auc": 0.7830730872489814,
+      "recall_at_1pct_fpr": 0.294284556141062,
+      "recall_ci95": [
+        0.2630725577624645,
+        0.32449331171463314
+      ]
+    },
+    {
+      "experiment": "main without graph",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.8670791909360098,
+      "pr_auc": 0.833013760948527,
+      "recall_at_1pct_fpr": 0.5427644912849615,
+      "recall_ci95": [
+        0.5228820429671666,
+        0.5669537900283744
+      ]
+    },
+    {
+      "experiment": "main without cluster",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.9039253161110077,
+      "pr_auc": 0.8628641747715469,
+      "recall_at_1pct_fpr": 0.5650587758411025,
+      "recall_ci95": [
+        0.5433623834616944,
+        0.5896128901499798
+      ]
+    },
+    {
+      "experiment": "main + current DNS (optimistic)",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.9328272574015402,
+      "pr_auc": 0.9069446437187126,
+      "recall_at_1pct_fpr": 0.6295095257397649,
+      "recall_ci95": [
+        0.6073267126064045,
+        0.6633664369679773
+      ]
+    },
+    {
+      "experiment": "graph only, trained on last 6 months only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.834380445472633,
+      "pr_auc": 0.6096709942415851,
+      "recall_at_1pct_fpr": 0.0044588569112282124,
+      "recall_ci95": [
+        0.0016214025131738954,
+        0.00710376976084312
+      ]
+    },
+    {
+      "experiment": "main (lexical+registration+graph+cluster), trained on last 6 months only",
+      "model": "lgbm",
+      "n_pos": 2467,
+      "n_neg": 5417,
+      "roc_auc": 0.9229158845439888,
+      "pr_auc": 0.8827163592400964,
+      "recall_at_1pct_fpr": 0.5634373733279286,
+      "recall_ci95": [
+        0.5391163356303202,
+        0.589592622618565
+      ]
+    }
+  ],
+  "subsets": {
+    "test domains present in the link graph": {
+      "graph only": {
+        "n_pos": 245,
+        "n_neg": 4224,
+        "roc_auc": 0.714308905380334,
+        "pr_auc": 0.12301735152086285,
+        "recall_at_1pct_fpr": 0.04081632653061224,
+        "recall_ci95": [
+          0.0163265306122449,
+          0.06938775510204082
+        ]
+      },
+      "main (lexical+registration+graph+cluster)": {
+        "n_pos": 245,
+        "n_neg": 4224,
+        "roc_auc": 0.7776167285095856,
+        "pr_auc": 0.19530435995570739,
+        "recall_at_1pct_fpr": 0.08163265306122448,
+        "recall_ci95": [
+          0.042755102040816326,
+          0.1306122448979592
+        ]
+      }
+    },
+    "test domains with a usable RDAP creation date": {
+      "registration only": {
+        "n_pos": 2037,
+        "n_neg": 3756,
+        "roc_auc": 0.910446541955715,
+        "pr_auc": 0.892653913804659,
+        "recall_at_1pct_fpr": 0.6480117820324006,
+        "recall_ci95": [
+          0.6278595974472263,
+          0.6728154148257242
+        ]
+      },
+      "main (lexical+registration+graph+cluster)": {
+        "n_pos": 2037,
+        "n_neg": 3756,
+        "roc_auc": 0.9436397100917373,
+        "pr_auc": 0.9256732798884912,
+        "recall_at_1pct_fpr": 0.6769759450171822,
+        "recall_ci95": [
+          0.6529209621993127,
+          0.6998159057437408
+        ]
+      }
+    }
+  },
+  "robustness": [
+    {
+      "experiment": "lexical only",
+      "recall_clean": 0.2622618565058776,
+      "recall_after_renaming": 0.0044588569112282124
+    },
+    {
+      "experiment": "graph only",
+      "recall_clean": 0.00526955816781516,
+      "recall_after_renaming": 0.00526955816781516
+    },
+    {
+      "experiment": "main (lexical+registration+graph+cluster)",
+      "recall_clean": 0.565464126469396,
+      "recall_after_renaming": 0.5561410620186461
+    }
+  ],
+  "importance": {
+    "reg_log_age_days": 0.161,
+    "tld": 0.099,
+    "graph_log_in_deg": 0.0988,
+    "graph_log_pagerank": 0.0736,
+    "graph_log_harmonic": 0.0635,
+    "lex_entropy": 0.0573,
+    "graph_log_hosts": 0.0488,
+    "graph_log_anti_trust": 0.0484,
+    "registrar": 0.0483,
+    "lex_vowel_ratio": 0.0479,
+    "lex_len": 0.0378,
+    "graph_log_out_deg": 0.0356,
+    "graph_log_trust": 0.0339,
+    "lex_min_edit_top": 0.0296,
+    "graph_recip_frac": 0.0285
+  },
+  "coverage": [
+    {
+      "split": "test",
+      "label": 0,
+      "rdap_age": 0.693,
+      "in_graph": 0.78,
+      "resolves_now": 0.896
+    },
+    {
+      "split": "test",
+      "label": 1,
+      "rdap_age": 0.826,
+      "in_graph": 0.099,
+      "resolves_now": 0.329
+    },
+    {
+      "split": "train",
+      "label": 0,
+      "rdap_age": 0.594,
+      "in_graph": 0.768,
+      "resolves_now": 0.9
+    },
+    {
+      "split": "train",
+      "label": 1,
+      "rdap_age": 0.731,
+      "in_graph": 0.577,
+      "resolves_now": 0.821
+    }
+  ],
+  "counts": [
+    {
+      "split": "test",
+      "label": 0,
+      "n": 5417
+    },
+    {
+      "split": "test",
+      "label": 1,
+      "n": 2467
+    },
+    {
+      "split": "train",
+      "label": 0,
+      "n": 4583
+    },
+    {
+      "split": "train",
+      "label": 1,
+      "n": 2097
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "clh": {
+    "kinds": [
+      "reg_burst",
+      "cocite",
+      "links_to"
+    ],
+    "clusters_ge2": 381,
+    "largest": 22,
+    "domains_in_clusters": {
+      "malicious": 592,
+      "benign": 520
+    },
+    "pure_malicious_clusters": 222,
+    "pure_benign_clusters": 139,
+    "mixed_clusters": 20,
+    "top_malicious_clusters": [
+      {
+        "size": 10,
+        "malicious": 10,
+        "via": {
+          "links_to": 481,
+          "cocite": 137,
+          "reg_burst": 10
+        },
+        "sample": [
+          "8-digital.net",
+          "guangtui.net",
+          "hebiyukang.net",
+          "mo25.net",
+          "panicirc.net",
+          "shuangtoushe.net"
+        ]
+      },
+      {
+        "size": 8,
+        "malicious": 8,
+        "via": {
+          "reg_burst": 8
+        },
+        "sample": [
+          "ctwyue.cfd",
+          "jiangpudianji.cfd",
+          "jinggongdq.cfd",
+          "mywqlife.cfd",
+          "pianochn.cfd",
+          "szdiaosudaoju.cfd"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "reg_burst": 6
+        },
+        "sample": [
+          "mmw-hmmwr.cfd",
+          "mmw-inmffm.cfd",
+          "mmw-mphmm.cfd",
+          "mmw-muph.cfd",
+          "mmw-pmnum.cfd",
+          "mmw-susurrus.cfd"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "reg_burst": 6
+        },
+        "sample": [
+          "ee-leeconic.cfd",
+          "eew-lumineewry.cfd",
+          "eew-petrichor.cfd",
+          "eew-susurrus.cfd",
+          "eew-sycopheewnt.cfd",
+          "eew-winsome.cfd"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "reg_burst": 6
+        },
+        "sample": [
+          "desptitod.com",
+          "maverif01.com",
+          "maverif02.com",
+          "maverif03.com",
+          "maverif04.com",
+          "nalozudo.com"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "reg_burst": 6
+        },
+        "sample": [
+          "canjearecompensas.click",
+          "canjedirecto.click",
+          "canjeypremios.click",
+          "mipuntodecanje.click",
+          "mundodecanjes.click",
+          "tusbeneficiosvip.click"
+        ]
+      },
+      {
+        "size": 5,
+        "malicious": 5,
+        "via": {
+          "reg_burst": 5
+        },
+        "sample": [
+          "d9m4q1k.cyou",
+          "g2k8m4x.pics",
+          "k2x7b5v.cyou",
+          "p7c1v9b.pics",
+          "t5n3w7q.pics"
+        ]
+      },
+      {
+        "size": 5,
+        "malicious": 5,
+        "via": {
+          "reg_burst": 5
+        },
+        "sample": [
+          "0i8rreu.pics",
+          "9ito90r.sbs",
+          "i9re88eu.pics",
+          "q1a2w1.lol",
+          "y6u6ytg.sbs"
+        ]
+      },
+      {
+        "size": 5,
+        "malicious": 5,
+        "via": {
+          "links_to": 5814,
+          "cocite": 5798,
+          "reg_burst": 5
+        },
+        "sample": [
+          "fsdingxi.com",
+          "haodajinshu.com",
+          "hengfengyx.com",
+          "sdjianrong.com",
+          "szmagnate.com"
+        ]
+      },
+      {
+        "size": 5,
+        "malicious": 5,
+        "via": {
+          "cocite": 7001,
+          "reg_burst": 5
+        },
+        "sample": [
+          "heyuanchuang.com",
+          "jlingch.com",
+          "mengxinbag.com",
+          "shuhuaplus.com",
+          "zzdayao.com"
+        ]
+      }
+    ],
+    "guilt_by_association_test": {
+      "flagged": 13,
+      "true_positive": 6,
+      "false_positive": 7,
+      "precision": 0.46153846153846156,
+      "recall": 0.0024321037697608433,
+      "benign_fpr": 0.0012922281705741185
+    },
+    "guilt_online_test": {
+      "flagged": 339,
+      "true_positive": 330,
+      "false_positive": 9,
+      "precision": 0.9734513274336283,
+      "recall": 0.13376570733684637,
+      "benign_fpr": 0.001661436219309581
+    }
+  },
+  "clall": {
+    "kinds": [
+      "reg_burst",
+      "cocite",
+      "links_to",
+      "ip",
+      "ns",
+      "mx"
+    ],
+    "clusters_ge2": 552,
+    "largest": 25,
+    "domains_in_clusters": {
+      "malicious": 833,
+      "benign": 842
+    },
+    "pure_malicious_clusters": 262,
+    "pure_benign_clusters": 225,
+    "mixed_clusters": 65,
+    "top_malicious_clusters": [
+      {
+        "size": 25,
+        "malicious": 25,
+        "via": {
+          "ip": 25,
+          "ns": 25,
+          "reg_burst": 19
+        },
+        "sample": [
+          "612736.cc",
+          "8267n263b29.top",
+          "9825x212v1.top",
+          "actualizar-myflix.com",
+          "alpha-f2e2.fr",
+          "bac-nbbnm.com"
+        ]
+      },
+      {
+        "size": 21,
+        "malicious": 21,
+        "via": {
+          "reg_burst": 21,
+          "ip": 18,
+          "ns": 18
+        },
+        "sample": [
+          "dansunavion.com",
+          "desptitod.com",
+          "espace-fr01.com",
+          "espace-fr02.com",
+          "espace-fr03.com",
+          "espace-fr05.com"
+        ]
+      },
+      {
+        "size": 16,
+        "malicious": 15,
+        "via": {
+          "ip": 32,
+          "cocite": 31,
+          "reg_burst": 16,
+          "ns": 16,
+          "mx": 16,
+          "links_to": 6
+        },
+        "sample": [
+          "365connections.com",
+          "akcigerkanserilazer.com",
+          "anaheimcarpetcleaning.com",
+          "annakovaleva.com",
+          "arovs.com",
+          "casaleco.com"
+        ]
+      },
+      {
+        "size": 15,
+        "malicious": 15,
+        "via": {
+          "reg_burst": 15,
+          "ip": 10,
+          "ns": 10
+        },
+        "sample": [
+          "asistenciabancaria.click",
+          "beneficiosplus.click",
+          "canjearecompensas.click",
+          "canjederecompensas.click",
+          "canjedirecto.click",
+          "canjepuntosfacil.click"
+        ]
+      },
+      {
+        "size": 16,
+        "malicious": 15,
+        "via": {
+          "links_to": 485,
+          "cocite": 153,
+          "reg_burst": 16,
+          "ip": 9,
+          "ns": 7
+        },
+        "sample": [
+          "8-digital.net",
+          "bruthendler.com",
+          "dlxedu.com",
+          "guangtui.net",
+          "hebiyukang.net",
+          "ksyjzb.com"
+        ]
+      },
+      {
+        "size": 8,
+        "malicious": 8,
+        "via": {
+          "reg_burst": 8
+        },
+        "sample": [
+          "ctwyue.cfd",
+          "jiangpudianji.cfd",
+          "jinggongdq.cfd",
+          "mywqlife.cfd",
+          "pianochn.cfd",
+          "szdiaosudaoju.cfd"
+        ]
+      },
+      {
+        "size": 7,
+        "malicious": 7,
+        "via": {
+          "links_to": 14,
+          "mx": 11,
+          "cocite": 8,
+          "ip": 7,
+          "ns": 7
+        },
+        "sample": [
+          "bego-bau.de",
+          "gaub-gmbh.de",
+          "gear-flon.de",
+          "gearflon.de",
+          "sleepandsmile.de",
+          "susimjk.de"
+        ]
+      },
+      {
+        "size": 9,
+        "malicious": 7,
+        "via": {
+          "cocite": 430,
+          "links_to": 25,
+          "ip": 9,
+          "ns": 9,
+          "mx": 9,
+          "reg_burst": 7
+        },
+        "sample": [
+          "aquaveil.net",
+          "bell-bara.com",
+          "changwonop.com",
+          "cocorost-556.jp",
+          "command-f.com",
+          "dele-b2.com"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "reg_burst": 6
+        },
+        "sample": [
+          "ee-leeconic.cfd",
+          "eew-lumineewry.cfd",
+          "eew-petrichor.cfd",
+          "eew-susurrus.cfd",
+          "eew-sycopheewnt.cfd",
+          "eew-winsome.cfd"
+        ]
+      },
+      {
+        "size": 6,
+        "malicious": 6,
+        "via": {
+          "cocite": 17,
+          "reg_burst": 6,
+          "ip": 6,
+          "ns": 6
+        },
+        "sample": [
+          "aranciocollection.com",
+          "cultureandtrade.com",
+          "encenadasuites.com",
+          "mostcarreview.com",
+          "sadrugpolicyweek.com",
+          "sheyuemeiji.com"
+        ]
+      }
+    ],
+    "guilt_by_association_test": {
+      "flagged": 56,
+      "true_positive": 35,
+      "false_positive": 21,
+      "precision": 0.625,
+      "recall": 0.014187271990271585,
+      "benign_fpr": 0.0038766845117223555
+    },
+    "guilt_online_test": {
+      "flagged": 420,
+      "true_positive": 396,
+      "false_positive": 24,
+      "precision": 0.9428571428571428,
+      "recall": 0.16051884880421566,
+      "benign_fpr": 0.004430496584825549
+    }
+  }
+}
